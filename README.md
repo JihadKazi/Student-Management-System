@@ -2,7 +2,7 @@ Student Management System
 
 A simple console based Student Management System written in C. It allows users to manage student records with file handling for persistent data storage.
 
-Features
+Features :
 Add Student
 View Students
 Search by Roll, Name, and Department
@@ -11,20 +11,20 @@ Delete Student
 Sort by Roll, Name, and CGPA
 File-based Data Storage
 
-Technologies
+Technologies :
 C Programming
 Structures
 File Handling
 Standard Library
 
-Compile & Run
+Compile & Run :
 gcc main.c -o student_management
 ./student_management
 
-File Structure
+File Structure :
 main.c
 students.txt
 README.md
 
-Author
+Author :
 KAZI JINNURINE JIHAD
